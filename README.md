@@ -14,8 +14,8 @@ Un proyecto tuyo, 10 encuentros, una sola pregunta: ¿cómo logro que un servici
 | 2 | Alcance, arquitectura y pruebas de aceptación | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/E02-alcance-pruebas.html) | [README v0.1 → v0.2](ejercicios/E02/) |
 | 3 | Contenedor, configuración y entorno reproducible | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/E03-contenedor-configuracion.html) | [reservas-canchas · rama `ejercicio-3-contenedor`](https://github.com/santiagohenao97/reservas-canchas/tree/ejercicio-3-contenedor) |
 | 4 | Integración continua y validación de cambios | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/E04-integracion-continua.html) | [Demo · reservas-canchas-ci](https://github.com/santiagohenao97/reservas-canchas-ci) |
-| 5 | Infraestructura declarativa y manejo de entornos | Próximamente | |
-| 6 | Actualización, salud y reversión | Próximamente | |
+| 5 | Infraestructura declarativa y manejo de entornos | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/E05-infraestructura-declarativa.html) | [Agente `terraform-engineer`](https://github.com/santiagohenao97/estudia-devops-tools) |
+| 6 | Actualización, salud y reversión | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/E06-actualizacion-salud-reversion.html) | [Demo · demo-e6-aws](https://github.com/santiagohenao97/demo-e6-aws) · [agente `release-engineer`](https://github.com/santiagohenao97/estudia-devops-tools) |
 | 7 | Conectividad, acceso y exposición del servicio | Próximamente | |
 | 8 | Telemetría, alertas y respuesta a incidentes | Próximamente | |
 | 9 | Auditoría, reproducibilidad y portafolio | Próximamente | |
