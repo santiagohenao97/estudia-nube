@@ -20,7 +20,7 @@ Un proyecto tuyo, 10 encuentros, una sola pregunta: ¿cómo logro que un servici
 | 8 | Telemetría, alertas y respuesta a incidentes | Próximamente | |
 | 9 | Auditoría, reproducibilidad y portafolio | Próximamente | |
 | 10 | Demostración, defensa y proyección operativa | Próximamente | |
-| Taller | GitHub Actions: publicación, comprobación y reversión | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/taller-github-actions.html) | [pulso-frontend](https://github.com/santiagohenao97/pulso-frontend) |
+| Taller | GitHub Actions: publicación, comprobación y reversión | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/taller-github-actions.html) | [pulso-frontend](https://github.com/santiagohenao97/pulso-frontend) · [pulso-backend](https://github.com/santiagohenao97/pulso-backend) |
 
 Las diapositivas también se pueden descargar desde la carpeta [`diapositivas/`](diapositivas/) y abrir en cualquier navegador, sin conexión.
 
