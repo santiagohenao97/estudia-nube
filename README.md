@@ -17,9 +17,9 @@ Un proyecto tuyo, 10 encuentros, una sola pregunta: ¿cómo logro que un servici
 | 5 | Infraestructura declarativa y manejo de entornos | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/E05-infraestructura-declarativa.html) | [Agente `terraform-engineer`](https://github.com/santiagohenao97/estudia-devops-tools) |
 | 6 | Actualización, salud y reversión | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/E06-actualizacion-salud-reversion.html) | [Demo · demo-e6-aws](https://github.com/santiagohenao97/demo-e6-aws) · [agente `release-engineer`](https://github.com/santiagohenao97/estudia-devops-tools) |
 | 7 | Conectividad, acceso y exposición del servicio | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/E07-conectividad-acceso-exposicion.html) | [Demo · demo-e7-aws](https://github.com/santiagohenao97/demo-e7-aws) |
-| 8 | Telemetría, alertas y respuesta a incidentes | Próximamente | |
-| 9 | Auditoría, reproducibilidad y portafolio | Próximamente | |
-| 10 | Demostración, defensa y proyección operativa | Próximamente | |
+| 8 | Telemetría, alertas y respuesta a incidentes | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/E08-telemetria-alertas-incidentes.html) | [Demo · demo-e8-aws](https://github.com/santiagohenao97/demo-e8-aws) |
+| 9 | Auditoría, reproducibilidad y portafolio | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/E09-auditoria-reproducibilidad-portafolio.html) | [Kit · demo-e9-auditoria](https://github.com/santiagohenao97/demo-e9-auditoria) |
+| 10 | Demostración, defensa y proyección operativa | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/E10-dia-de-caos-defensa-proyeccion.html) | [Demo · demo-e8-aws, consola de fallas `v1.8.0`](https://github.com/santiagohenao97/demo-e8-aws) |
 | Taller | GitHub Actions: publicación, comprobación y reversión | [Ver](https://santiagohenao97.github.io/estudia-nube/diapositivas/taller-github-actions.html) | [pulso-frontend](https://github.com/santiagohenao97/pulso-frontend) · [pulso-backend](https://github.com/santiagohenao97/pulso-backend) |
 
 Las diapositivas también se pueden descargar desde la carpeta [`diapositivas/`](diapositivas/) y abrir en cualquier navegador, sin conexión.
